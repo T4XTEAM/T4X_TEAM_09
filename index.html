@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T4X GLORY BOT</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#090d18;color:white;
+  font-family:Arial,sans-serif;padding:20px;
+}
+header{text-align:center;padding:20px}
+h1{color:#a78bfa}
+.card{
+  background:#171e32;border:1px solid #343d5c;
+  border-radius:15px;padding:18px;margin:15px 0;
+}
+.value{font-size:30px;color:#a78bfa;font-weight:bold}
+input,button{
+  width:100%;padding:13px;margin-top:10px;
+  border-radius:8px;border:0;font-size:16px;
+}
+button{background:#8055ed;color:white;font-weight:bold}
+small{color:#aab2c5}
+</style>
+</head>
+<body>
+<header>
+<h1>👑 T4X GLORY BOT</h1>
+<p>T4X_TEAM • INDIA SERVER</p>
+<small>Guild ID: 3057869197</small>
+</header>
+
+<div class="card">
+<h3>🏆 Total Guild Glory</h3>
+<div class="value" id="glory">0</div>
+<small>Manual demo data</small>
+</div>
+
+<div class="card">
+<h3>📊 Update Glory</h3>
+<input id="newGlory" type="number"
+placeholder="Enter current glory">
+<button onclick="updateGlory()">UPDATE GLORY</button>
+</div>
+
+<div class="card">
+<h3>👥 Guild Information</h3>
+<p>Guild: T4X_TEAM</p>
+<p>Server: India 🇮🇳</p>
+<p>Status: Dashboard Demo</p>
+</div>
+
+<div class="card">
+<h3>📱 Instagram Group</h3>
+<p>T4X_TEAM_09</p>
+<p>Automatic integration: Not connected</p>
+</div>
+
+<script>
+function updateGlory(){
+ const value=document.getElementById("newGlory").value;
+ if(value==="" || Number(value)<0){
+  alert("Enter valid Glory");
+  return;
+ }
+ document.getElementById("glory").innerText=
+ Number(value).toLocaleString();
+}
+</script>
+</body>
+</html>
